@@ -42,7 +42,7 @@ class CatalogView(TemplateView):
         
         if category_slug:
             current_category = get_object_or_404(Category, slug = category_slug)
-            products =product.filter(category=current_category)
+            products =Product.filter(category=current_category)
             
         query = self.request.GET.get('q')
         if query:
