@@ -5,6 +5,7 @@ class Category(models.Model):
     
     name = models.CharField(max_length=100)              #category name
     slug = models.CharField(max_length=100, unique=True) # generate unique url for category
+
     
     def save(self, *args, **kwargs):
         if not self.slug:
